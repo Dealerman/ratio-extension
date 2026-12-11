@@ -8,11 +8,17 @@ Extensión de Chrome que muestra, junto a las métricas de cada post de X (Twitt
 - **Sin backend ni API de X:** lee las métricas que X ya muestra en la página.
 - Interfaz en **español** e **inglés**, según el idioma de X. Temas claro, dim y oscuro.
 
-> *English:* Ratio is a Chrome extension that shows the public engagement rate next to each X post and highlights the top performers. No permissions beyond x.com, no servers, everything runs locally. Install steps are below (clone, `npm install`, `npm run build`, then "Load unpacked" the `dist/` folder); the UI follows X's language (English/Spanish).
+> *English:* Ratio is a Chrome extension that shows the public engagement rate next to each X post and highlights the top performers. No permissions beyond x.com, no servers, everything runs locally. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/ratio/eoaklfipnimfkfpfehlegoeogkgfabae) or build it yourself (clone, `npm install`, `npm run build`, then "Load unpacked" the `dist/` folder); the UI follows X's language (English/Spanish).
 
 ---
 
 ## Instalación
+
+### Opción A — Chrome Web Store (recomendado)
+
+Instalala desde la [ficha de Ratio en la Chrome Web Store](https://chromewebstore.google.com/detail/ratio/eoaklfipnimfkfpfehlegoeogkgfabae) con **Agregar a Chrome**. Se actualiza sola.
+
+### Opción B — Compilarla desde el código
 
 Requisitos: [Node.js](https://nodejs.org) 24 o superior.
 
