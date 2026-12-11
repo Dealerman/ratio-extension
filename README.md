@@ -8,36 +8,36 @@ Extensión de Chrome que muestra, junto a las métricas de cada post de X (Twitt
 - **Sin backend ni API de X:** lee las métricas que X ya muestra en la página.
 - Interfaz en **español** e **inglés**, según el idioma de X. Temas claro, dim y oscuro.
 
-> *English:* Ratio is a Chrome extension that shows the public engagement rate next to each X post and highlights the top performers. No permissions beyond x.com, no servers, everything runs locally. Install steps are below; the UI follows X's language (English/Spanish).
+> *English:* Ratio is a Chrome extension that shows the public engagement rate next to each X post and highlights the top performers. No permissions beyond x.com, no servers, everything runs locally. Install steps are below (clone, `npm install`, `npm run build`, then "Load unpacked" the `dist/` folder); the UI follows X's language (English/Spanish).
 
 ---
 
 ## Instalación
 
-### Opción A — Descargar la versión lista (recomendado)
+Requisitos: [Node.js](https://nodejs.org) 24 o superior.
 
-1. En la página de [Releases](../../releases/latest) descargá `ratio-<versión>.zip`.
-2. Descomprimilo en una carpeta que no vayas a borrar (Chrome la lee cada vez que abre).
+1. Descargá el código: botón verde **Code → Download ZIP** en GitHub (y descomprimilo), o cloná el repositorio:
+
+   ```bash
+   git clone https://github.com/Dealerman/ratio-extension.git
+   cd ratio-extension
+   ```
+
+2. Compilá la extensión:
+
+   ```bash
+   npm install
+   npm run build
+   ```
+
+   Se genera la carpeta `dist/`. Guardala en un lugar que no vayas a borrar: Chrome la lee cada vez que abre.
 3. Abrí `chrome://extensions` y activá **Modo de desarrollador** (arriba a la derecha).
-4. Tocá **Cargar descomprimida** y elegí la carpeta descomprimida (la que contiene `manifest.json`).
+4. Tocá **Cargar descomprimida** y elegí la carpeta `dist/`.
 5. Abrí [x.com](https://x.com) y recargá la pestaña.
 
 Tip: fijá la extensión desde el ícono de piezas de Chrome para verla siempre.
 
-### Opción B — Compilarla vos
-
-Requisitos: [Node.js](https://nodejs.org) 24 o superior.
-
-```bash
-git clone <URL-de-este-repositorio>
-cd ratio
-npm install
-npm run build
-```
-
-Después seguí los pasos 3–5 de la opción A, eligiendo la carpeta `dist/`.
-
-Para actualizar: descargá la versión nueva (o `git pull` + `npm run build`) y tocá el botón de recarga de Ratio en `chrome://extensions`.
+**Para actualizar:** `git pull` (o descargá el ZIP nuevo), `npm install`, `npm run build` y tocá el botón de recarga de Ratio en `chrome://extensions`.
 
 ---
 
